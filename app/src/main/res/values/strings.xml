@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Health Care+</string>
+    <string name="welcome_subtitle">Vaš pomoćnik za lekove</string>
+    <string name="your_photo">Vaša fotografija</string>
+    <string name="what_is_your_name">Kako se zovete?</string>
+    <string name="enter_name_placeholder">Unesite ime...</string>
+    <string name="start_button">Započnimo</string>
+    <string name="alert_enter_name">Molimo unesite vaše ime.</string>
+    
+    <string name="hello">Zdravo,</string>
+    <string name="next_medication">Vaš sledeći lek je:</string>
+    <string name="tomorrow">Sutra</string>
+    <string name="alarm_active">ALARM AKTIVAN!</string>
+    <string name="take_in">Popijte za:</string>
+    <string name="no_scheduled_meds">Nema zakazanih lekova</string>
+    <string name="other_meds">Ostali lekovi</string>
+    <string name="taken">Popijeno</string>
+    <string name="tomorrow_at">Sutra u %s</string>
+    
+    <string name="nav_calls">Pozivi</string>
+    <string name="nav_home">Početna</string>
+    <string name="nav_therapy">Lekovi</string>
+    <string name="nav_profile">Profil</string>
+    
+    <string name="its_time">VREME JE!</string>
+    <string name="take_med_now">Popijte lek odmah</string>
+    <string name="mark_taken">LEK JE POPIJEN</string>
+</resources>
